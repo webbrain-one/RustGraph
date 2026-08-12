@@ -1,3 +1,5 @@
+
+
 # RustGraph: Robust Anomaly Detection in Dynamic Graphs by Jointly Learning Structural-Temporal Dependency
 
 The PyTorch implementation of the IEEE TKDE paper "RustGraph: Robust Anomaly Detection in Dynamic Graphs by Jointly Learning Structural-Temporal Dependency".
@@ -20,7 +22,7 @@ matplotlib==3.7.1
 
 ## Reproducibility
 
-To reproduce the main results in the paper (Section 5.2), execute `bash run.sh $DATASET`
+To reproduce the main results in the paper (Section 5.2), execute `bash run.sh $DATASET` (Supported datasets: `uci`, `digg`, `btc_otc`, `btc_alpha`, `email`, `as_topology`)
 
 To reproduce the results of noisy labels (Section 5.4), execute `bash exp_noise_ratio.sh $DATASET`
 
